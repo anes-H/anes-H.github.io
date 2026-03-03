@@ -1,0 +1,163 @@
+
+iframe {
+	height:80vh;
+	width:70%;
+	display:block;
+	
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color:#e8dfcf;
+	font-size: 16px;
+}
+
+ /*apparence du site + couleur*/
+.presentation {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.presentation img {
+  width: 120px;   /* plus fiable que % ici */
+  height: auto;
+}
+
+.texte-presentation {
+  flex: 1;
+  color:#2f2f2f;
+}
+th { width: 500px;}
+ul {
+  list-style-image: url(puce-zelda.png); /* image comme puce attention à l’esthétique */
+}
+
+
+#entete-de-page {
+	padding: 5px;
+	height: 100px;
+	background-color:#e8dfcf;
+	font-size: 32px;
+	font-weight: bold;
+	font-variant: small-caps;
+	text-align: center;
+}
+
+#bloc-menu {
+	height: 36px;
+	background-color:#d9cfbb;
+	float: center;
+	color: #333;
+}
+#contenu {
+	padding: 10px;
+	background-color:#e8dfcf;
+	color:#000000;
+}
+#infos {
+	color: #163880;
+	font-style: italic;
+}
+
+
+#pied-de-page {
+	padding: 5px;
+	background-color:#e8dfcf;
+	font-size: 11px;
+	color:#333;
+}
+
+
+.bouton.active {
+Color: #0015FF;
+}	
+
+.bouton {
+	display: inline-block;
+	text-align: center;
+	text-decoration: none;
+	font-weight: 400;
+	color: #4984D1;
+	font-size: 4rem;
+	line-height: 2em;
+	margin: 0 20px; 
+}
+
+/*mettre une image aux bords arrondis*/
+
+.arrondie {
+-moz-border-radius:7px;
+-webkit-border-radius:7px;
+border-radius:7px;
+}
+
+.arrondie1 {
+-moz-border-radius:100px;
+-webkit-border-radius:100px;
+border-radius:100px;
+}
+
+a:link {
+  color:#304D4D;
+  text-decoration: none;
+}
+
+a:visited {
+  color:  #18042E;
+  text-decoration: none;
+}
+
+
+a:hover {
+ color: #FFFFFF;
+ text-decoration: none;
+ 
+}
+
+a:active {
+    color: #601EBD;
+	 text-decoration: none;
+}
+
+.presentation-titre{
+    font-family: 'Dosis', sans-serif;
+    font-size: 28px;
+    color:#1f3a5f;
+}
+
+.grille-videos{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:15px;
+}
+
+.grille-videos iframe{
+    width:100%;
+    height:35vh;
+    border:none;
+}
+/* images de la page passions */
+#contenu img {
+  width: 600px;      /* même largeur */
+  height: 600px;     /* même hauteur */
+  object-fit: cover; /* évite que l’image se déforme */
+}
+.passions {
+  display: flex;
+  gap: 40px;          /* espace entre les deux blocs */
+  justify-content: center;
+}
+
+.bloc-passion {
+  text-align: center; /* centre le titre et l'image */
+}
+
+.image-passions {
+  width: 1250px;
+  height: 1075px;
+  object-fit: cover;
+}
+
+

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="utf-8">
+<title>Énergie - Le Journal de 20h</title>
+
+<!-- lien CSS (le fichier doit être dans le même dossier !) -->
+<link rel="stylesheet" href="style.css">
+
+<!-- polices du journal -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Libre+Baskerville&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>Le Journal de 20h</h1>
+<p class="sous-titre">Énergie</p>
+</header>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="conflits.html">Conflits</a>
+<a href="energie.html">Énergie</a>
+<a href="inflation.html">inflation</a>
+</nav>
+
+<div class="article">
+
+<h2 class="titre-section">La question énergétique</h2>
+
+<p>
+Depuis ces derniers mois, la question de l’énergie est au cœur de l’actualité internationale.
+Les tensions géopolitiques et la forte demande mondiale posent des défis importants pour
+garantir un approvisionnement énergétique stable et durable pour tous.
+</p>
+
+<div class="galerie">
+<img src="img7.jpg" >
+<img src="img8.jpg">
+</div>
+
+<p>
+Face à ces enjeux, de nombreux pays accélèrent le développement des énergies renouvelables comme l’éolienne et l'énergie solaire afin d’atteindre la neutralité carbone d’ici 2050.<br>
+Cet objectif vise à réduire fortement les émissions de CO₂ et à protéger l’environnement pour les générations futures.
+</p>
+
+<div class="galerie">
+<img src="img9.jpg" >
+<img src="img10.jpg">
+</div>
+<!-- Musique du journal -->
+<div class="player">
+
+<audio id="zic">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<br>
+<button onclick="changeState(0)">PLAY</button>
+<button onclick="changeState(1)">PAUSE</button>
+<button onclick="changeState(2)">STOP</button>
+</div>
+
+</div>
+
+<script>
+let audio=document.querySelector("#zic");
+
+/* volume du journal (0 = muet, 1 = max) */
+audio.volume = 0.3;
+
+function changeState(x){
+
+if(x==0){
+audio.play();
+}
+
+if(x==1){
+audio.pause();
+}
+
+if(x==2){
+audio.pause();
+audio.currentTime=0;
+}
+}
+</script>
+</div>
+
+
+</body>
+</html>

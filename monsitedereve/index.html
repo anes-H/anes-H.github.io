@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le Journal de 20h</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Titre placé en haut à gauche -->
+<header>
+<h1>Le Journal de 20h</h1>
+
+</header>
+
+<!-- Menu placé en haut de la page -->
+<nav>
+<a href="index.html">Accueil</a>
+<a href="conflits.html">conflits</a>
+<a href="energie.html">énergie</a>
+<a href="inflation.html">inflation</a>
+</nav>
+
+<div class="article">
+
+<h2>Les grandes tendances de la semaine</h2>
+
+<p>
+Les journaux internationaux ont principalement évoqué les tensions entre
+plusieurs pays ainsi que les discussions diplomatiques pour tenter de
+stabiliser certaines régions du monde. L’économie reste également une
+préoccupation majeure pour les citoyens.
+</p>
+
+
+<!-- 1. Conflits et tensions -->
+<h3>Conflits et tensions internationales</h3>
+<p>
+Des discussions diplomatiques ont eu lieu entre plusieurs pays afin de réduire
+les tensions et d’encourager la coopération internationale face aux crises actuelles.
+</p>
+
+<div class="galerie">
+<img src="img1.jpg">
+<img src="img2.jpg">
+</div>
+
+
+<!-- 2. Économie et technologie -->
+<h3>Économie et nouvelles technologies</h3>
+<p>
+L’économie reste au cœur de l’actualité, avec la hausse des prix de l’énergie et de l’alimentation qui continue d’affecter le pouvoir d’achat des ménages.
+</p>
+
+<div class="galerie">
+<img src="img3.jpg">
+<img src="img4.jpg">
+</div>
+
+
+<!-- Musique du journal -->
+<div class="player">
+
+<audio id="zic">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<br>
+<button onclick="changeState(0)">PLAY</button>
+<button onclick="changeState(1)">PAUSE</button>
+<button onclick="changeState(2)">STOP</button>
+</div>
+
+</div>
+
+<script>
+let audio=document.querySelector("#zic");
+
+/* volume du journal (0 = muet, 1 = max) */
+audio.volume = 0.3;
+
+function changeState(x){
+
+if(x==0){
+audio.play();
+}
+
+if(x==1){
+audio.pause();
+}
+
+if(x==2){
+audio.pause();
+audio.currentTime=0;
+}
+}
+</script>
+
+
+</body>
+</html>
+

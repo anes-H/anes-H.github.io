@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Conflits - Le Journal de 20h</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Libre+Baskerville&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+<h1>Le Journal de 20h</h1>
+<p class="sous-titre">Conflits internationaux</p>
+</header>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="conflits.html">Conflits</a>
+<a href="energie.html">Énergie</a>
+<a href="inflation.html">inflation</a>
+</nav>
+
+<div class="article">
+
+<!-- 1. Conflits et tensions -->
+<h2 class="titre-section">Conflits et tensions internationales</h2>
+
+<p>
+Les tensions internationales restent particulièrement fortes, notamment avec la guerre entre la Russie et l’Ukraine ainsi que les affrontements entre Israël et la Palestine.<br>
+ Les appels au cessez-le-feu et aux négociations diplomatiques se multiplient afin d’éviter une aggravation du conflit et de protéger les populations civiles.
+
+</p>
+
+<div class="galerie">
+<img src="img5.jpg">
+<img src="img6.jpg">
+</div>
+
+<p>
+Pour en savoir plus sur la situation:
+</p>
+
+<div class="videos-double">
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/DRk6C1GeNms?si=C8UBvfFu3xmFX6ZN"
+title="YouTube video player"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen></iframe>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/oLIIV1IXuig?si=1aMLvyfGGq8lj7nm"
+title="YouTube video player"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+referrerpolicy="strict-origin-when-cross-origin"
+allowfullscreen></iframe>
+
+
+</div>
+<!-- Musique du journal -->
+<div class="player">
+
+<audio id="zic">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<br>
+<button onclick="changeState(0)">PLAY</button>
+<button onclick="changeState(1)">PAUSE</button>
+<button onclick="changeState(2)">STOP</button>
+</div>
+
+</div>
+
+<script>
+let audio=document.querySelector("#zic");
+
+/* volume du journal (0 = muet, 1 = max) */
+audio.volume = 0.3;
+
+function changeState(x){
+
+if(x==0){
+audio.play();
+}
+
+if(x==1){
+audio.pause();
+}
+
+if(x==2){
+audio.pause();
+audio.currentTime=0;
+}
+}
+</script>
+ 
+</body>
+</html>
+
+

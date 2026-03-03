@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Inflation - Le Journal de 20h</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Libre+Baskerville&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>Le Journal de 20h</h1>
+<p class="sous-titre">Hausse des prix</p>
+</header>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="conflits.html">Conflits</a>
+<a href="energie.html">Énergie</a>
+<a href="inflation.html">inflation</a>
+</nav>
+
+<div class="article">
+
+<h2 class="titre-section">La hausse des prix au quotidien</h2>
+
+<p>
+De nos jours, le coût de la vie est devenu un sujet central pour de nombreux citoyens.
+ Les dépenses quotidiennes, qu’il s’agisse de se nourrir, de se loger ou de se déplacer, occupent désormais une place importante dans les préoccupations des ménages.
+
+</p>
+
+<!-- Images du haut : le constat -->
+<div class="galerie">
+<img src="img11.jpg" alt="comparaison des prix en magasin">
+<img src="img12.jpg" alt="produits premiers prix supermarché">
+</div>
+
+<p>
+Cette situation est visible lors des achats courants, notamment pour l’alimentation et les produits essentiels.
+Les consommateurs sont de plus en plus attentifs aux prix affichés.
+</p>
+
+<!-- Images du bas : les conséquences -->
+<div class="galerie">
+<img src="img3.jpg" alt="rayons de supermarché">
+<img src="img4.jpg" alt="caddie de courses">
+
+</div>
+
+<!-- Musique du journal -->
+<div class="player">
+
+<audio id="zic">
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<br>
+<button onclick="changeState(0)">PLAY</button>
+<button onclick="changeState(1)">PAUSE</button>
+<button onclick="changeState(2)">STOP</button>
+</div>
+
+</div>
+
+<script>
+let audio=document.querySelector("#zic");
+
+/* volume du journal (0 = muet, 1 = max) */
+audio.volume = 0.3;
+
+function changeState(x){
+
+if(x==0){
+audio.play();
+}
+
+if(x==1){
+audio.pause();
+}
+
+if(x==2){
+audio.pause();
+audio.currentTime=0;
+}
+}
+</script>
+
+</div>
+
+</body>
+</html>
